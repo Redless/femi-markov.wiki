@@ -1,0 +1,1 @@
+https://stackoverflow.com/questions/11218477/how-can-i-use-pickle-to-save-a-dict/33245595#33245595
